@@ -78,6 +78,7 @@ A web platform designed to manage and operate online bingo games, initially deve
 - **UI/UX Design:** Using my graphic design background to create intuitive and user-centered interfaces.
 - **Continuous Learning:** Always exploring new technologies and improving my development skills.
 
+<!--
 ---
 
 ### 📊 GitHub Statistics
@@ -92,3 +93,4 @@ A web platform designed to manage and operate online bingo games, initially deve
 <p align="center">
   <i>Building, learning, and improving — one project at a time.</i>
 </p>
+-->
